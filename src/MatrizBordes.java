@@ -16,7 +16,6 @@ MostrarMatriz(matriz1);
 MostrarMatriz(matriz2);
     }
     public static int[][] CrearMatriz(){
-        
         int [] [] CatrizCreada  =new  int[3][3];
         for (int i = 1; i < 3; i++) {
             for (int j = 1; j < 3; j++) {

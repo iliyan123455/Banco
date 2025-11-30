@@ -133,6 +133,7 @@ public class Cuenta {
      *
      * @return Cadena con el nombre del titular y el número de cuenta.
      */
+    //comentario para el segundo commit
     @Override
     public String toString() {
         return "Titular: " + nombre + "\nCuenta: " + cuenta;
